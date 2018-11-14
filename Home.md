@@ -3,6 +3,5 @@ This is the API project for Participedia, so-named because it was originally int
 * [[Getting Started]] New users start here
 * [[Configuring Server]] What you'll need to define for your server to function and where to get those values
 * [[Important Docs]] Pointers to docs for libraries we use
-* [[Philosophy]] Some words about the way the project should ideally work and links to supporting articles
 * [[Migrations]] Running migrations
 * [[SQL for Anarchists]] Why and how we are using SQL directly and not a NoSQL database or an ORM.
