@@ -24,7 +24,7 @@ export ASSETS_URL=http://assets.participedia.xyz.s3-website-us-east-1.amazonaws.
 export TESTLOCAL=true
 ```
 
-Populate these values into your local environment with `. .env` and start the server using `npm start`
+Populate these values into your local environment with `. .env` (if you use `zsh` instead of `bash` use `source .env` instead) and start the server using `npm start`
 
 Assuming everything so far has worked, you should be able to load the page locally now and these URLs should work:
 
