@@ -10,8 +10,8 @@ NOTE: Depending on the current state of refactoring, not all of these may be imp
 * `?page=[pageno]` for pagination of search results
 * `?display=[list | grid]` layout of search results
 * `?type=[all | cases | methods | tools | organizations | resources | news | users]` filter, only returns selected type
-* `returnType=[null | map]` return search results for display or for map
-* `resultType=[json | csv | xml | html | htmlfrag]` to get back different formats from the API
+* `returns=[null | map]` return search results for display or for map
+* `returns=[json | csv | xml | html | htmlfrag]` to get back different formats from the API
 
 #### Search path
 
