@@ -31,6 +31,12 @@ select initcap(replace(split_part(name, '@', 1), '.', ' ')), email from users wh
 UPDATE cases SET scope_of_influence = ltrim(rtrim(scope_of_influence, '}'), '{');
 ```
 
+You can use `split_part(string, separator, index)` to get one part of a split string, indexes start at 1.
+
+```sql
+split_part(key, '_value_', 1)
+```
+
 ## Manipulating array values
 
 Use `unnest` to turn arrays into rows
