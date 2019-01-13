@@ -45,6 +45,7 @@ More detail about our development goals:
 * [URL Design](https://web.archive.org/web/20180314081550/http://warpspire.com:80/posts/url-design) Ironically this is an archive.org link because the original URL is broken.
 * [What Screens Want](https://frankchimero.com/writing/what-screens-want/) Long, but good
 * [Everything Easy is Hard Again](https://frankchimero.com/writing/everything-easy-is-hard-again/) Also long, also good, sums up what we're trying to achieve with this refactor.
+* [Coding sites with your bare hands](https://medium.com/@mattholt/its-2019-and-i-still-make-websites-with-my-bare-hands-73d4eec6b7)
 
 Fun:
 
