@@ -26,7 +26,7 @@ export TESTLOCAL=true
 
 Populate these values into your local environment with `. .env` (if you use `zsh` instead of `bash` use `source .env` instead).
 
-Start the server using `npm start` and run `npm run watch` to bundle and watch the JS files.
+Start the server using `npm start` and in another terminal window use `npm run watch` to bundle and watch the JS files.
 
 Assuming everything so far has worked, you should be able to load the page locally now and these URLs should work:
 
