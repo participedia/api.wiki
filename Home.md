@@ -5,3 +5,4 @@ This is the API project for Participedia, so-named because it was originally int
 * [[Important Docs]] Pointers to docs for libraries we use
 * [[Migrations]] Running migrations
 * [[SQL for Anarchists]] Why and how we are using SQL directly and not a NoSQL database or an ORM.
+* [[AWS Lambda]] Using lambda function to resize images
