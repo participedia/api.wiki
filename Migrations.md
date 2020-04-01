@@ -1,2 +1,2 @@
-* When you make changes that require Postgres migration, update `migratelocallatest`, `migratestagelatest` and `migrateprodlatest` to the latest migration file you work on. For example `psql -d \"${DATABASE_STAGE_URL}\" -f \"migrations/migration_047.sql\"`, `047` is the latest migration file.
-* Call `npm run migrate[stage|prod]latest` on Heroku
+* When you make changes that require Postgres migration, update `migratelatest` to the latest migration file you work on. For example `psql -d \"${DATABASE_STAGE_URL}\" -f \"migrations/migration_047.sql\"`, `047` is the latest migration file.
+* Call `npm run migratelatest` on Heroku
