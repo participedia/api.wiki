@@ -6,7 +6,7 @@ To initialize the database, install `postgresql` if necessary and run
 
 ```bash
 createdb "participedia"
-psql -d "participedia" -f setup.sql
+psql -d "participedia" -f setup.sql -U ${USER}
 DATABASE_URL="postgres://${USER}@localhost:5432/participedia" node migrations/import_json.js
 psql -d "participedia" -f migrations/all_migrations.sql
 ```
