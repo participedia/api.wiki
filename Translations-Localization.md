@@ -1,0 +1,64 @@
+# Localization
+
+### Overview & work flow
+We are using Phrase app for translation management, machine translations and human translation verification. In the app we are using a [node.js i18n library](https://github.com/mashpie/i18n-node) to serve the correct locale files. To add or edit new content, update `locales/en.js` following the key naming conventions outlined below. Once you have added new content to `/locales/en.js` you will need upload `/locales/en.js` to Phrase which will kick off the automatic machine translations for the other languages. Once those are complete, you need to download the other language *.js files and open a PR with the updated files.
+
+### Rendering localized text in HBS templates
+Use the `t` helper function and pass the key of the string you wish to render.
+```
+<p>{{t "research.surveys.p1"}}</p>
+```
+
+For strings that require interpolation of variables, use the `__` function in the template and `%s` in the string definition to represent each variable you are passing in:
+
+string definition in en.js:
+```
+"about.cases.example": "For example, this case on %sParis’s 2017 Participatory Budget%s
+is one of over 160 case entries documenting the use of participatory methods to give
+citizens stronger influence over the distribution of public resources.",
+```
+
+in HBS template:
+```
+{{{__ "about.cases.example" "<a href='/case/5008'>" "</a>"}}}
+```
+
+### Getting localized text in a controller
+```
+req.__("title_label")
+```
+
+### Key Best Practices
+- for single words and short titles or phrases, use the actual text as the key.
+```
+{
+  "Cases": "Cases",
+  "Publish": "Publish",
+  "Project Director and Co-Founder": "Project Director and Co-Founder",
+}
+```
+
+- for page/section specific text use dot-notation to name space pages/sections
+```
+{
+  "about.cases.p1": "Cases are events and instances of participatory politics
+   and governance of all shapes and sizes.",
+
+  "about.ckmc.title": "Communications & Knowledge Mobilization Committee",
+
+  "research.tagline": "Participedia is guided by the research question:
+   What kinds of participatory processes work best, for what purposes,
+   and under what conditions?",
+}
+```
+
+### Dynamic keys
+
+values for field options can be retrieved using this key format:
+`name:${fieldName}-key:${fieldOptionKey}`
+eg: name:implementers_of_change-key:experts
+
+labels, instructional text and placeholders for articles are in this format:
+`${article.type}_${view}_${name}_label`
+eg: case_edit_title_label
+eg: case_view_title_label
