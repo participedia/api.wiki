@@ -14,7 +14,7 @@ All requests to the API are required to be authorized using an API key. An unaut
 }
 ```
 
-To authorize a request, you have to set the `API_KEY` authorization header to your issued API key value. A NodeJS example request is given below:
+To authorize a request, set the `API_KEY` authorization header to your issued API key value. A NodeJS example request is given below:
 
 ```
 const request = require('request');
