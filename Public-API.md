@@ -32,8 +32,8 @@ request(options, function (error, response) {
 ```
 
 ### Making a Request
-All API requests are to call the base URL endpoint with the resource name and optional parameters.
-The API base url endpoint is `https://participedia.net/api/v1` and resource names can be one of `/cases`, `/organizations` or `/methods`. If none of the optional parameters are given, the API returns the latest 50 entries for the given resource. Otherwise, the API returns results that are filtered by the parameters.
+All API requests are made to the base URL endpoint with the resource name and optional parameters.
+The API base URL endpoint is `https://participedia.net/api/v1` and resource names can be one of `/cases`, `/organizations` or `/methods`. If none of the optional parameters are given, the API returns the latest 50 entries for the given resource. Otherwise, the API returns results that are filtered by the parameters.
 
 Available parameters can be one or more of the options listed in the table below:
 
