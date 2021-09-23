@@ -46,12 +46,12 @@ Available parameters can be one or more of the options listed in the table below
 A request to retrieve the oldest 50 methods, sorted by last updated date will look like below:
 `https://participedia.net/api/v1/methods?skip=0&limit=50&sortKey=-updated_date`
 
-**Note: Only English language results acre currently returned by the API**
+**Note: Only English language results are currently returned by the API**
 
 ### Request Response
 
 #### Success Response
-Successful requests result in a `200 Ok`response code that returns a JSON object with a single key that matches the requested resource' name, and a value that is a JSON array of requested resource values, For example, a request to fetch `cases` will return a JSON array in the format below:
+Successful requests result in a `200 Ok` response code that returns a JSON object with a single key that matches the requested resource' name, and a value that is a JSON array of requested resource values, For example, a request to fetch `cases` will return a JSON array in the format below:
 
 ```
     {
