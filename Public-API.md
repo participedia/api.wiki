@@ -67,3 +67,25 @@ An authorized request that fails will return a `400 Bad Request` response code w
         "error": "Error message" // Reason for request failure
     }
 ```
+
+#### Filters
+
+
+API calls for a list of cases, methods, and organizations that can have specific parameters. We are adding filters as parameters.
+
+We can use these filters.
+
+| Parameter | Type | Notes |
+| ------ | ------ | ------ |
+| selectedCategory | string | **Required** parameter, it can be `case`, `organization` or `method` |
+| scope_of_influence | string | |
+| purposes | string | |
+| approaches | string | |
+| public_spectrum | string | |
+| open_limited | string | |
+| recruitment_method | string | |
+| method_types | string | |
+| tools_techniques_types | string | |
+| facetoface_online_or_both | string | |
+| organizer_types | string | |
+| country | string | |
