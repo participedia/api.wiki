@@ -1,6 +1,6 @@
 # Participedia Public API
 
-Participedia expose our data via an API. To get started, please contact us to receive a free API key, which needs to be added to the HTTP header (`API_KEY`) to be able to access our API.
+Participedia expose our data via an API. To get started, please contact us to receive a free API key, which needs to be added to the HTTP header (`API-KEY`) to be able to access our API.
 
 ## API
 Participedia exposes a REST API that allows an authorized application perform HTTP `GET` operations to retrieve a paginated list of cases, methods or organization. The API request parameters are uniform across all three result types, but returned results are not uniform in structure.
