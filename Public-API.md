@@ -42,6 +42,19 @@ Available parameters can be one or more of the options listed in the table below
 | skip | number | 0 | Number of entries to skip before selecting results to return. |
 | limit | number | 50 | Maximum number of entries to return from the API.  `Maximum is 200` |
 | sortKey | string | post_date | Resource column name by which the returned response is sorted. To sort results in decending order a minus sign (-) is added before the sort key, otherwise, the result is sorted in ascending order. *Note: The sort key may vary by resource type* |
+| selectedCategory | string | | **Required** parameter, it can be `case`, `organization` or `method` |
+| scope_of_influence | string | |
+| purposes | string | | |
+| approaches | string | | |
+| public_spectrum | string | | |
+| open_limited | string | | |
+| recruitment_method | string | | |
+| method_types | string | | |
+| tools_techniques_types | string | |
+| facetoface_online_or_both | string | | |
+| organizer_types | string | | |
+| country | string | | |
+
 
 A request to retrieve the oldest 50 methods, sorted by last updated date will look like below:
 `https://participedia.net/api/v1/methods?skip=0&limit=50&sortKey=-updated_date`
@@ -71,21 +84,7 @@ An authorized request that fails will return a `400 Bad Request` response code w
 #### Filters
 
 
-API calls for a list of cases, methods, and organizations that can have specific parameters. We are adding filters as parameters.
+API calls for a list of cases, methods, and organizations that can have specific parameters. We are adding filters as parameters. The list of the filters can be seen in the table of the parameters.
 
-We can use these filters.
-
-| Parameter | Type | Notes |
-| ------ | ------ | ------ |
-| selectedCategory | string | **Required** parameter, it can be `case`, `organization` or `method` |
-| scope_of_influence | string | |
-| purposes | string | |
-| approaches | string | |
-| public_spectrum | string | |
-| open_limited | string | |
-| recruitment_method | string | |
-| method_types | string | |
-| tools_techniques_types | string | |
-| facetoface_online_or_both | string | |
-| organizer_types | string | |
-| country | string | |
+Example: 
+`https://participedia.net/api/v1/cases?general_issues=arts&purposes=make&selectedCategory=case`
