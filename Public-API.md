@@ -55,8 +55,8 @@ Available parameters can be one or more of the options listed in the table below
 | tools_techniques_types | string | | Specific methods, tools and techniques used in the case. It can be `manage`, `collect`, `facilitate`, etc
 | facetoface_online_or_both | string | | Use of online or face to face interaction for the case. It can be `facetoface`, `online` and `both` |
 | organizer_types | string | | Type of organizers or managers. It can be `academic`, `activist`, `community`, etc |
-| funder_types | string | | Type of funder. It can be academic`, `activist`, `community`, etc |
-| change_types | string | | Most relevant type of change to which the case contributed. It can be changes`, `changes_civic`, `changes_public`, etc |
+| funder_types | string | | Type of funder. It can be `academic`, `activist`, `community`, etc |
+| change_types | string | | Most relevant type of change to which the case contributed. It can be `changes`, `changes_civic`, `changes_public`, etc |
 | country | string | | Country where the primary case activities occurred.|
 
 
