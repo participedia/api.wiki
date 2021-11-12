@@ -43,17 +43,21 @@ Available parameters can be one or more of the options listed in the table below
 | limit | number | 50 | Maximum number of entries to return from the API.  `Maximum is 200` |
 | sortKey | string | post_date | Resource column name by which the returned response is sorted. To sort results in decending order a minus sign (-) is added before the sort key, otherwise, the result is sorted in ascending order. *Note: The sort key may vary by resource type* |
 | selectedCategory | string | | **Required** parameter, it can be `case`, `organization` or `method` |
-| scope_of_influence | string | |
-| purposes | string | | |
-| approaches | string | | |
-| public_spectrum | string | | |
-| open_limited | string | | |
-| recruitment_method | string | | |
-| method_types | string | | |
-| tools_techniques_types | string | |
-| facetoface_online_or_both | string | | |
-| organizer_types | string | | |
-| country | string | | |
+| | | |  ---- CASE FILTER ---- |
+| general_issues | string | | Most relevant issue addressed in the case. It can be `agriculture`, `arts`, `business`, etc. *Note: If you want to use two or more items you need to separate it with a comma `,` |
+| scope_of_influence | string | | Geographical or jurisdictional scope of the case. It can be `organization`, `neighbourhood`, `city/town`, `metropolitan`, etc|
+| purposes | string | | Most relevant purpose of the case. It can be `make`, `make_influence`, `deliver`, etc.|
+| approaches | string | | | Most relevant approach of the case. It can be `advocacy`, `citizenship`, `civil`, etc. |
+| public_spectrum | string | | Goal from the IAP2 Spectrum of Public Participation that the case best represents. It can be `inform`, `consult`, `involv`, etc|
+| open_limited | string | | Participation open to all or limited to a subset of the population. It can be `open`, `open_to, `limited`, etc |
+| recruitment_method | string | | Method used to recruit a limited subset of the population. It can be `captive`, `random`, `stratified`, etc |
+| method_types | string | | Most relevant method of the case. It can be `captive`, `random`, `stratified`, etc |
+| tools_techniques_types | string | | Specific methods, tools and techniques used in the case. It can be `manage`, `collect`, `facilitate`, etc
+| facetoface_online_or_both | string | | Use of online or face to face interaction for the case. It can be `facetoface`, `online` and `both` |
+| organizer_types | string | | Type of organizers or managers. It can be `academic`, `activist`, `community`, etc |
+| funder_types | string | | Type of funder. It can be academic`, `activist`, `community`, etc |
+| change_types | string | | Most relevant type of change to which the case contributed. It can be changes`, `changes_civic`, `changes_public`, etc |
+| country | string | | Country where the primary case activities occurred.|
 
 
 A request to retrieve the oldest 50 methods, sorted by last updated date will look like below:
