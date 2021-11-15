@@ -72,6 +72,13 @@ Available parameters can be one or more of the options listed in the table below
 | scope_of_influence | string | | Select up to three geographical or jurisdictional boundaries within which this method can be implemented. It can be `organization`, `neighbourhood`, `city/town`, etc. |
 | level_polarization | string | | Level of political polarization this method can handle. It can be `not`, `low`, `moderate`, etc. |
 | level_complexity | string | | Level of complexity this method can handle. It can be `very_low`, `low`, `moderate`, etc. |
+| **--- ORGANIZATION FILTER ---** | | | |
+| scope_of_influence | string | | Select up to three geographical or jurisdictional boundaries within which this organization is active. It can be `organization`, `neighbourhood`, `city/town`, etc. |
+| sector | string | | In what sector does this organization operate? It can be `_profit`, `government`, `non_profit_non_gov`, etc. |
+| general_issues | string | | Most relevant issue addressed in the project or event. It can be `agriculture`, `arts`, `business`, etc. |
+| type_method | string | | Select and rank up to three types of methods used by this organization, with “1” indicating the most relevant. It can be `collaborative`, `community`, `deliberative`, etc. |
+| type_tool | string | | Select and rank up to three types of tools/techniques used by this organization, with “1” indicating the most relevant. It can be `manage`, `collect`, `facilitate`, etc. |
+| country | string | | Country where the primary activities occurred. |
 
 A request to retrieve the oldest 50 methods, sorted by last updated date will look like below:
 `https://participedia.net/api/v1/methods?skip=0&limit=50&sortKey=-updated_date`
