@@ -43,7 +43,7 @@ Available parameters can be one or more of the options listed in the table below
 | limit | number | 50 | Maximum number of entries to return from the API.  `Maximum is 200` |
 | sortKey | string | post_date | Resource column name by which the returned response is sorted. To sort results in decending order a minus sign (-) is added before the sort key, otherwise, the result is sorted in ascending order. *Note: The sort key may vary by resource type* |
 | selectedCategory | string | | **Required** parameter, it can be `case`, `organization` or `method` |
-| | | |  ---- CASE FILTER ---- |
+|  **---- CASE FILTER ----** | | | |
 | general_issues | string | | Most relevant issue addressed in the case. It can be `agriculture`, `arts`, `business`, etc. *Note: If you want to use two or more items you need to separate it with a comma `,` |
 | scope_of_influence | string | | Geographical or jurisdictional scope of the case. It can be `organization`, `neighbourhood`, `city/town`, `metropolitan`, etc|
 | purposes | string | | Most relevant purpose of the case. It can be `make`, `make_influence`, `deliver`, etc.|
@@ -58,7 +58,16 @@ Available parameters can be one or more of the options listed in the table below
 | funder_types | string | | Type of funder. It can be `academic`, `activist`, `community`, etc |
 | change_types | string | | Most relevant type of change to which the case contributed. It can be `changes`, `changes_civic`, `changes_public`, etc |
 | country | string | | Country where the primary case activities occurred.|
-
+| **---- METHOD FILTER ---** | | | |
+| method_types | string | | Most relevant method of the project or event. It can be `collaborative`, `community`, `deliberative`, etc. |
+| purpose_method | string | | Select and rank up to three purposes that this method best serves, with “1” indicating the most relevant. It can be `make`, `make_influence`, etc. |
+| public_spectrum | string | | Goal from the IAP2 Spectrum of Public Participation that the method best represents. It can be `inform`, `consult`, `involve`, etc. |
+| open_limited | string | | Participation open to all or limited to a subset of the population. It can be `open`,`open_to`, `limited`, etc.|
+| recruitment_method | string | | Method used to recruit a limited subset of the population. It can be `captive`, `random`, `stratified`, etc. |
+| number_of_participants | string | | Select and rank up to three group sizes that this method can accommodate, with “1” indicating the optimal size. It can be `individuals`, `small`, `medium`, etc. |
+| facetoface_online_or_both | string | | Use of online or face to face interaction for the project or event. It can be `facetoface`, `online` and `both`. |
+| facilitators | string | | Does this method require a facilitator at some point during the process? It can be `yes` or `no`. |
+| participants_interactions | string | | Select and rank up to three types of interaction that can take place among participants using this method, with “1” indicating the most typical form. It can be `acting`, `ask`, `discussion`, etc. |
 
 A request to retrieve the oldest 50 methods, sorted by last updated date will look like below:
 `https://participedia.net/api/v1/methods?skip=0&limit=50&sortKey=-updated_date`
