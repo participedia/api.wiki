@@ -68,6 +68,10 @@ Available parameters can be one or more of the options listed in the table below
 | facetoface_online_or_both | string | | Use of online or face to face interaction for the project or event. It can be `facetoface`, `online` and `both`. |
 | facilitators | string | | Does this method require a facilitator at some point during the process? It can be `yes` or `no`. |
 | participants_interactions | string | | Select and rank up to three types of interaction that can take place among participants using this method, with “1” indicating the most typical form. It can be `acting`, `ask`, `discussion`, etc. |
+| decision_methods | string | | Select up to three types of decision making that are compatible with this method, with “1” indicating the most typical form of decision making. It can be `opinion`, `idea`, `general`, etc. |
+| scope_of_influence | string | | Select up to three geographical or jurisdictional boundaries within which this method can be implemented. It can be `organization`, `neighbourhood`, `city/town`, etc. |
+| level_polarization | string | | Level of political polarization this method can handle. It can be `not`, `low`, `moderate`, etc. |
+| level_complexity | string | | Level of complexity this method can handle. It can be `very_low`, `low`, `moderate`, etc. |
 
 A request to retrieve the oldest 50 methods, sorted by last updated date will look like below:
 `https://participedia.net/api/v1/methods?skip=0&limit=50&sortKey=-updated_date`
