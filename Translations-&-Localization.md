@@ -64,3 +64,6 @@ labels, instructional text and placeholders for articles are in this format:
 `${article.type}_${view}_${name}_label`
 eg: case_edit_title_label
 eg: case_view_title_label
+
+
+# Supporting a new language
