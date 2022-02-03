@@ -67,3 +67,24 @@ eg: case_view_title_label
 
 
 # Supporting a new language
+
+### Add new language in the switcher
+
+To support a new language we should add a new language in switcher on the top right position of the page and on the bottom left position of the page as well. To do this we should add this:
+
+In the `handlebars-helper.js` in method `getLanguageSelectorTabs,` we should add a new title of the language like this
+
+```
+{ title: i18n("Dutch", context), key: "nl" },
+```
+
+And in `constants.js` should add this
+
+```
+{
+    twoLetterCode: "nl",
+    name: "Dutch"
+}
+```
+
+### Add new locale 
