@@ -68,7 +68,7 @@ eg: case_view_title_label
 
 # Supporting a new language
 
-To support a new language we should do these steps
+To support a new language we should do these steps:
 
 1. Add new language in the switcher
 
@@ -95,7 +95,7 @@ We should translate all static text via Phrase and add them into the project.
 
 3. Add new language in creating/editing entry in dropdown input
 
-We need to allow the user when creating an entry to be able to type text in the new language as well. We should add these codes:
+We need to allow the user when creating an entry to be able to type text in the new language as well. We should add this codes:
 
 Add this in `select.html` file
 
