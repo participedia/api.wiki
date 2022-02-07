@@ -70,7 +70,9 @@ eg: case_view_title_label
 
 ### Add new language in the switcher
 
-To support a new language we should add a new language in switcher on the top right position of the page and on the bottom left position of the page as well. To do this we should add this:
+To support a new language we should do these steps
+
+1. Add a new language in switcher on the top right position of the page and on the bottom left position of the page as well. To do this we should add this:
 
 In the `handlebars-helper.js` in method `getLanguageSelectorTabs,` we should add a new title of the language like this
 
@@ -87,4 +89,22 @@ And in `constants.js` should add this
 }
 ```
 
-### Add new locale 
+2. Add new locale 
+
+We should translate all static text via Phrase and add them into the project.
+
+3. Add new language in creating/editing entry in dropdown input
+
+We need to allow the user when creating an entry to be able to type text in the new language as well. We should add these codes:
+
+Add this in `select.html` file
+
+```
+<option {{#if (isEqual req.locale "nl" )}}selected{{/if}} value="nl">{{t 'name:nl'}}</option>
+```
+
+And this in `submit-form-language-selector.html` file
+
+```
+<span class="js-form-language-selector" data-language="nl">Dutch</span>
+```
