@@ -91,11 +91,11 @@ And in `constants.js` should add this
 
 2. Add new locale 
 
-We should translate all static text via Phrase and add them into the project.
+Translate all static text via Phrase and add them into the project.
 
 3. Add new language in creating/editing entry in dropdown input
 
-We need to allow the user when creating an entry to be able to type text in the new language as well. We should add this codes:
+We need to allow the user to create an entry in the new language as well. To do so add these code:
 
 Add this in `select.html` file
 
