@@ -108,3 +108,5 @@ And this in `submit-form-language-selector.html` file
 ```
 <span class="js-form-language-selector" data-language="nl">Dutch</span>
 ```
+
+4. Run `scripts/generate-entry-i18n-single-language.js` to translate all existing data into the new language. Change the `language` object variable accordingly.
