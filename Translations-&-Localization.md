@@ -110,3 +110,7 @@ And this in `submit-form-language-selector.html` file
 ```
 
 4. Run `scripts/generate-entry-i18n-single-language.js` to translate all existing data into the new language. Change the `language` object variable accordingly.
+
+# Supporting a new search language
+
+If we want to support search engines in a new language we should create a migration script for the search index on that language that we want to support. After that, we just need to run our migration script.
