@@ -113,4 +113,18 @@ And this in `submit-form-language-selector.html` file
 
 # Supporting a new search language
 
-If we want to support search engines in a new language we should create a migration script for the search index on that language that we want to support. After that, we just need to run our migration script.
+If we want to support search engines in a new language we should create a migration script for the search index on the language that we want to support. To create a migration script we should do next:
+
+1. In the `migration` folder we should create a new `sql` file. The name of the file should contain `migration` and increase the number of the last sql file created.
+2. Content of the file should be the same as what we have in files from `migration_052` to `migration_057`. We can copy that and we should change the language on what we want to support.
+3. Now we need to run the script. First, in `package.json` we need to change `migratelatest` to support our script. Example how it can look likes.
+
+```
+"migratelatest": "f(){ psql -d \"postgres://postgres:12345@localhost:5432/participedia\" -f \"migrations/migration_051.sql\"; };f",
+```
+
+Then we just need to run the script with this command:
+
+```
+npm run migratelatest
+```
