@@ -1,6 +1,6 @@
 # Participedia Public API
 
-Participedia expose our data via an API. To get started, please contact us to receive a free API key, which needs to be added to the HTTP header (`API-KEY`) to be able to access our API.
+Participedia expose our data via an API. To get started, please contact us to receive a free API key, which needs to be added to the HTTP header (`api_key`) to be able to access our API.
 
 ## API
 Participedia exposes a REST API that allows an authorized application perform HTTP `GET` operations to retrieve a paginated list of cases, methods or organization. The API request parameters are uniform across all three result types, but returned results are not uniform in structure.
@@ -14,7 +14,7 @@ All requests to the API are required to be authorized using an API key. An unaut
 }
 ```
 
-To authorize a request, set the `API-KEY` authorization header to your issued API key value. A NodeJS example request is given below:
+To authorize a request, set the `api_key` authorization header to your issued API key value. A NodeJS example request is given below:
 
 ```
 const request = require('request');
@@ -22,7 +22,7 @@ const options = {
   'method': 'GET',
   'url': 'https://participedia.net/api/v1/cases',
   'headers': {
-    'API-KEY': 'YOUR_API_KEY_HERE'
+    'api_key': 'YOUR_API_KEY_HERE'
   }
 };
 request(options, function (error, response) {
